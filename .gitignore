@@ -1,0 +1,104 @@
+# Sensitive Configuration Files
+projectweb/config.php
+config.php
+
+# Database Files
+*.sql
+*.db
+*.sqlite
+
+# Log Files
+*.log
+logs/
+error_log
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup Files
+*.bak
+*.backup
+backup/
+
+# Cache Files
+cache/
+*.cache
+
+# Session Files
+sessions/
+*.sess
+
+# Upload Directory (optional - remove if you want to track uploaded images)
+projectweb/upload/
+
+# Long filename patterns
+**/Apple_*_big*.jpg
+**/apple_*_big*.jpg
+
+# Vendor Dependencies (if using Composer)
+vendor/
+composer.lock
+
+# Node Modules (if using npm)
+node_modules/
+package-lock.json
+
+# Environment Files
+.env
+.env.local
+.env.production
+
+# OS Generated Files
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime Data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage Directory
+coverage/
+
+# FontAwesome SVG files (long filenames)
+projectweb/css/vendorzz/fontawesome-free/svgs/
+
+# Long filename images
+projectweb/img/about/11639594348a46oiqppgm5q073rktaaxu4szgn0lvrp0eq0j39kqc08skbq931nzhc8ogm7bvemplm5uzurkb29ohqernyblwsoelhbbmmmgzxb.png
+projectweb/img/about/hd-shopping-cart-white-logo-icon-transparent-png-11640441682ecem2ohejv.png
+projectweb/img/about/white-shopping-cart-icon-isolated-on-transparent-vector-25547724.jpg
+projectweb/img/concept-equal-opportunities-entertainment-media-industry_883586-17239.avif
+projectweb/upload/Apple_watch-series7-availability_hero_10052021_big.jpg.slideshow-xlarge_2x.jpg
+projectweb/upload/Apple_watch_series7-availability_hero_10052021_big.jpg.slidehow-xlarge_2x.jpg
+
+# Dependency Directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity

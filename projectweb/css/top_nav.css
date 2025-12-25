@@ -1,0 +1,124 @@
+/* Custom CSS for Bootstrap 'nav-link' class */
+
+
+
+.navbar {
+  padding:0rem;
+  margin-bottom:2rem;
+
+}
+
+
+.nav2{
+	border-top: 2px solid #010101;
+    border-bottom: #010101 2px solid;
+    font-size: 27px;
+    font-weight: 600;
+    color: #141414;
+    padding: 5px;
+   
+
+
+   
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'roboto', sans-serif;
+    font-size: 40;
+    
+   
+}
+
+.navbar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #626161;
+    z-index: 9;
+  
+}
+
+.nav{
+    padding: 10px 10vw 10px 20vw;
+    display: flex;
+    justify-content: space-between;
+    background-color: #313131;
+}
+
+.brand-logo{
+    height: 60px;
+}
+
+.nav-items{
+    display: flex;
+    align-items: center;
+}
+
+.search{
+    width: 600px;
+    display: flex;
+}
+
+.search-box{
+    width: 80%;
+    height: 40px;
+    padding: 10px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: 1px solid #f8f8f8;
+    text-transform: capitalize;
+    background: none;
+    color: #242424;
+    outline: none;
+    background-color: #f8f8f8;
+}
+
+.search-btn{
+    width: 20%;
+    height: 40px;
+    padding: 10px 20px;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background: #d7d7d7;
+    color: #252525;
+    text-transform: capitalize;
+    font-size: 15px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.search-box::placeholder{
+    color: rgb(32, 32, 32);
+}
+
+.nav-items{
+	margin: 0px 0px 0px 100px;
+  
+  
+}
+.nav-items a{
+    margin-left: 50px;
+   
+ 
+}
+
+.brand-logo{
+    height: 80px;
+	margin: 10px 200px 20px 80px;
+}
+
+/* Medium devices (tablets, 768px and up) 
+The navbar toggle appears at this breakpoint */
+@media (min-width: 768px) {  
+.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  border-radius:0;
+ }
+}

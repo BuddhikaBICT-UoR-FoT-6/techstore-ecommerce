@@ -1,0 +1,236 @@
+.container{
+	/* #border:1px solid red; */
+	width:900px;
+	display: flex;
+	height: 450px;
+	margin:auto;
+	#border-radius:10px;
+	flex-direction: column;
+
+}
+.pic-titel-container{
+	width: 100%;
+	padding: 5px;
+	border:1px solid black;
+	border-radius: 5px;
+	box-shadow: 0 2px 4px rgba(192, 192, 192, 0.4);
+	margin:10px auto;
+	height:  20%;
+	background-color:#232323;
+	
+}
+.form-container{
+	width: 100%;
+	padding: 5px;
+	border:1px solid black;
+	border-radius: 5px;
+	box-shadow: 0 2px 4px rgba(192, 192, 192, 0.4);
+	margin:10px auto;
+	height:  68%;
+	background-color:#232323;
+
+	
+}
+.img-titel{
+	height:85px;
+	width:85px;
+	border:2px solid red;
+	border-radius: 50%;
+	object-fit: cover;
+}
+tr,table{
+	width:850px;
+	/* border:1px solid red; */
+	margin:auto;
+}
+
+h3{
+	font-family:'Open Sans';
+	letter-spacing: 2px;
+	color:white;
+}
+.inputText_1,.inputText_2 {
+    border-radius: 20px;
+    border: 3px solid blue;
+	margin : 0 auto;
+	height:40px;
+	display:flex;
+	padding: 20px 10px;
+	background-color:#212020;
+	color: white;
+	
+}
+.inputText_1 {
+	width:300px;
+}
+.inputText_2{
+	width:729px;
+}
+.input {
+    padding: 8px;
+    /* #border: 1px solid yellow; */
+}
+label{
+	
+	margin: auto;
+	color:white;
+	padding-left:61px;
+	padding-top:4px;
+}
+.button{
+	border-radius: 5px;
+   /*  border: 0px solid blue; */
+    border: none;
+	margin : 0 auto;
+	height:40px;
+	display:flex;
+	padding: 20px 10px;
+	background-color:blue;
+	color: white;
+	width:729px;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	font-family: 'Open Sans';
+	letter-spacing: 2px;
+	font-size:16px;
+}
+.button:hover{
+	border-radius: 5px;
+	transform: scale(1.01);
+    /* border: 0px solid blue; */
+	margin : 0 auto;
+	height:40px;
+	display:flex;
+	padding: 20px 10px;
+	background-color:#FF6666;
+	color: white;
+	width:729px;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	font-family: 'Open Sans';
+	letter-spacing: 2px;
+}
+body{
+	background-color:#353535;
+}
+.img-button{
+	color:white;
+	height:40px;
+	width:100px;
+	background-color:blue;
+	border:none;
+	border-radius:10px;
+	font-size:16px;
+	font-family: 'Open Sans';
+}
+.img-button:hover{
+	background-color:#FF6666;
+	transform: scale(1.01);
+}
+.card-container {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(192, 192, 192, 0.4);
+    margin: 10px auto;
+    height:  68%;
+    background-color: #232323;
+    display: flex;
+    flex-direction: column; 
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.cards-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+	#border:1px solid white;
+	height:  68%;
+}
+.card {
+    width: 20%;
+    height: 166px;
+    margin: 10px;
+    border:3px solid black;
+    background-color: #1f1f1f;
+	margin:auto;
+	border-radius:20px;
+	#border:1px solid white;
+}
+.cards-row2{
+	height:80px;
+	display: flex;
+	#border:1px solid white;
+}
+.img-card{
+	width:50px;
+	height:50px;
+	padding:20px;
+}
+.h3-count{
+	padding:10px;
+}
+.card:hover{
+	transform:scale(1.08);
+	background-color:#2c2c2c;
+	border: 1px solid blue;
+}
+.custom-file-input {
+  background-color: #0077cc;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.custom-file-input:hover {
+  background-color: #005599;
+}
+
+.real-file-input {
+  position: absolute;
+  visibility: hidden;
+  width: 0;
+  height: 0;
+}
+.error-message {
+    background-color: #f44336; 
+    color: white; 
+    padding: 10px; 
+    border-radius: 5px;
+    text-align: center; 
+    font-weight: bold; 
+    margin-bottom: 10px; 
+}
+
+.darktable {
+    background-color: #333; 
+    color: #fff;
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px auto;
+}
+.darktable th {
+    background-color: #555;
+    color: #fff; 
+    font-weight: bold;
+    text-align: left;
+    padding: 10px;
+}
+.darktable tr {
+    border-bottom: 1px solid #666;
+}
+.darktable tr:nth-child(even) {
+    background-color: #444;
+}
+.darktable tr:nth-child(odd) {
+    background-color: #333; 
+}
+.darktable td {
+    padding: 10px;
+}

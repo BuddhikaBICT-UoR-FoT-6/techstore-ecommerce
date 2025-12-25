@@ -1,0 +1,110 @@
+
+.header{
+  overflow: hidden;
+  background-color:#727478 ;
+  padding: 10px 10px ;
+  
+}
+
+.header a {
+  float: left;
+  color: white;
+  text-align: center;
+  padding: 7px;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 20px;
+  border-radius: 4px;
+  width: 100px;
+  border:1px solid black;
+}
+
+.header a.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.header a:hover {
+  background-color: #555; 
+  color: white;
+}
+
+.header a.active {
+  background-color: dodgerblue;
+  color: white;
+}
+
+.header-right {
+  float: right;
+}
+.header-center {
+  margin: auto;
+  width: 70%;
+}
+
+.header-center a {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+@media screen and (max-width: 500px) {
+  .header a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+  .header-right {
+    float: none;
+  }
+}
+
+.search-bar {
+  height: 35px;
+  width: 400px;
+  border-radius: 8px;
+  background-color: #333; 
+  color: white; 
+}
+
+.search-button {
+  height: 35px;
+  width: 90px;
+  background-color: #212020;
+  color: white;
+  border-radius: 20px 10px;
+  border: none;
+}
+
+.h-button {
+/*   border: 1px solid black;
+  border-radius:50%; */
+  padding: 10px 20px;
+  background-color: #727478;
+}
+
+.img {
+  height: 30px;
+
+}
+
+.img:hover {
+  transform: scale(1.1);
+}
+
+.search-button:hover {
+  background-color: #363534;
+  color: #b3b1c4;
+}
+
+.logo {
+  width: 150px;
+  height: 50px;
+  background-color: #3498db;
+  color: #fff; 
+  font-size: 24px;
+  text-align: center;
+}
+
+hr {
+  margin-top: -15px;
+}

@@ -1,0 +1,75 @@
+html, body {
+  height: 100%;
+}
+
+body {
+  line-height: 24px;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  visibility: visible;
+  font-family: 'Nunito', sans-serif;
+  color: #242424;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 80px;
+  margin: 0 0 100px;
+  padding: 0;
+  color: #1D1678;
+  text-align: center;
+}
+
+
+.wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 600px;
+  padding: 100px;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  box-shadow: 0 15px 25px rgba(0,0,0,.4);
+  border-radius: 10px;
+}
+
+
+.wrapper .form-group {
+  position: relative;
+}
+
+input[type=text], select {
+	margin: 10px 0px 20px 0px;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #2B1E83;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #15113B;
+}
+
+input[type=reset] {
+  width: 100%;
+  background-color: #EBECF0;
+  color: black;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=reset]:hover {
+  background-color: #D3D3D3;
+}
+

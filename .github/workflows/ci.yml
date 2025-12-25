@@ -1,0 +1,55 @@
+name: TechStore CI/CD
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: TechStore
+        ports:
+          - 3306:3306
+        options: --health-cmd="mysqladmin ping" --health-interval=10s --health-timeout=5s --health-retries=3
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Setup PHP
+      uses: shivammathur/setup-php@v2
+      with:
+        php-version: '8.1'
+        extensions: mbstring, xml, ctype, iconv, intl, pdo_mysql, dom, filter, gd, iconv, json, mbstring, pdo
+
+    - name: Wait for MySQL
+      run: |
+        while ! mysqladmin ping -h"127.0.0.1" -P"3306" -uroot -proot --silent; do
+          sleep 1
+        done
+
+    - name: Create database
+      run: |
+        mysql -h 127.0.0.1 -P 3306 -u root -proot -e "CREATE DATABASE IF NOT EXISTS TechStore;"
+        mysql -h 127.0.0.1 -P 3306 -u root -proot TechStore < database/techstore.sql
+
+    - name: Copy config file
+      run: cp projectweb/config.example.php projectweb/config.php
+
+    - name: Update config for testing
+      run: |
+        sed -i "s/your_database_username/root/g" projectweb/config.php
+        sed -i "s/your_database_password/root/g" projectweb/config.php
+
+    - name: Check PHP syntax
+      run: find projectweb -name "*.php" -exec php -l {} \;
+
+    - name: Run basic connectivity test
+      run: php -r "include 'projectweb/config.php'; echo 'Database connection successful';"
